@@ -30,8 +30,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..900,0..100;1,9..144,500..800,0..100&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" type="image/webp" href="fotos/brendha-wpp-512.webp"
-        imagesrcset="fotos/brendha-wpp-400.webp 400w, fotos/brendha-wpp-512.webp 512w"
+  <link rel="preload" as="image" type="image/webp" href="fotos/brendha-topo-800.webp"
+        imagesrcset="fotos/brendha-topo-440.webp 440w, fotos/brendha-topo-800.webp 800w"
         imagesizes="(min-width: 960px) 400px, 74vw">
 
   <script type="application/ld+json">
@@ -55,13 +55,11 @@
     "hasMap": "https://maps.google.com/?cid=13267245690429228602",
     "areaServed": [{ "@type": "City", "name": "Florianópolis" }, { "@type": "Country", "name": "Brasil" }],
     "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "08:00", "closes": "18:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "08:00", "closes": "20:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "08:00", "closes": "19:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "12:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "09:00", "closes": "17:00" }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "08:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "12:00" }
     ],
-    "knowsAbout": ["Psicoterapia", "Terapia Cognitivo-Comportamental", "Terapia de Aceitação e Compromisso", "Terapia Comportamental Dialética", "Avaliação neuropsicológica", "Neuropsicologia", "Ansiedade", "Depressão", "Estresse", "Ataques de pânico", "TDAH", "Autismo"],
+    "availableLanguage": ["Portuguese", "English"],
+    "knowsAbout": ["Psicoterapia", "Terapia Cognitivo-Comportamental", "Terapia de Aceitação e Compromisso", "Terapia Comportamental Dialética", "Avaliação neuropsicológica", "Neuropsicologia", "Terapia assistida por animais", "Transtornos do humor", "TDAH", "Transtorno de ansiedade generalizada", "Burnout", "Transtornos de personalidade", "Depressão", "Autismo", "Saúde mental e trabalho"],
     "sameAs": ["https://www.instagram.com/psibrendhatw/", "https://www.doctoralia.com.br/perfil/brendha-tavares-wachholz"],
     "founder": {
       "@type": "Person",
@@ -169,8 +167,6 @@
     }
 
     /* Faixa de modelo e marcadores: apagar ao publicar */
-    .aviso-modelo { background: #FFF3C4; color: #5B4300; font-size: .8rem; text-align: center; padding: .5rem 1rem; line-height: 1.45; }
-    .preencher { display: inline-block; background: #FFF3C4; color: #5B4300; border: 1.5px dashed #C99A2E; border-radius: 6px; padding: 0 .45em; font: 500 .82rem/1.7 var(--texto); font-style: normal; letter-spacing: 0; text-transform: none; vertical-align: middle; }
 
     /* Letras recortadas de revista */
     .recorte { display: inline-flex; align-items: flex-end; gap: .05em; line-height: 1; filter: drop-shadow(.035em .05em 0 rgba(43, 30, 24, .22)); }
@@ -345,7 +341,7 @@
     .lista-check li { display: flex; align-items: flex-start; gap: .7rem; color: var(--marinho-texto); }
     .lista-check svg { flex: none; width: 1.25rem; height: 1.25rem; margin-top: .22rem; color: var(--laranja); }
     .avaliacao-foto { justify-self: center; width: min(80%, 320px); --fc: -2.5deg; }
-    .avaliacao-foto img { aspect-ratio: 550 / 800; object-fit: cover; }
+    .avaliacao-foto img { aspect-ratio: 640 / 931; object-fit: cover; }
     .avaliacao-foto .fita { --fr: 3deg; }
     .passos-cartao { position: relative; background: var(--creme); color: var(--tinta); border-radius: var(--raio); padding: 1.8rem 1.5rem 1.7rem; box-shadow: 0 30px 50px -34px rgba(0, 0, 0, .8); }
     .passos-cartao h3 { color: var(--tinta); }
@@ -378,7 +374,7 @@
     }
     .bilhete mark { background: none; color: inherit; text-decoration: underline wavy rgba(200, 100, 31, .7); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
     .formato-presencial .foto-local { margin: -.4rem -.3rem 1.3rem; border-radius: 14px; overflow: hidden; }
-    .formato-presencial .foto-local img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 22%; }
+    .formato-presencial .foto-local img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 50%; }
     .formato address { font-style: normal; color: var(--tinta-suave); margin-bottom: 1rem; line-height: 1.6; }
     .formato address strong { color: var(--tinta); }
     .mapa { margin-top: 1.3rem; border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 10; background: var(--pessego-claro); }
@@ -397,7 +393,7 @@
     /* Sobre */
     .sobre { display: grid; gap: 3rem; align-items: start; }
     .sobre-foto { justify-self: center; width: min(86%, 380px); --fc: -2.5deg; }
-    .sobre-foto img { aspect-ratio: 690 / 840; object-fit: cover; }
+    .sobre-foto img { aspect-ratio: 4 / 5; object-fit: cover; }
     .sobre-foto .b6 { top: -1.2rem; right: -1rem; width: 2rem; height: 2rem; color: var(--laranja); }
     .sobre-texto > p:not(.etiqueta) { color: var(--tinta-suave); }
     .citacao { margin: 1.9rem 0; padding: 1.4rem 1.4rem 1.3rem 1.6rem; background: var(--papel); border-left: 5px solid var(--laranja); border-radius: 0 14px 14px 0; box-shadow: 0 22px 36px -30px rgba(90, 40, 10, .55); }
@@ -411,7 +407,6 @@
     .fora { position: relative; padding: 1.5rem 1.3rem 1.3rem; background: var(--papel); transform: rotate(1.4deg); box-shadow: 0 1px 0 rgba(43, 30, 24, .06), 0 22px 36px -28px rgba(90, 40, 10, .6); }
     .fora .fita { --fr: -3deg; }
     .fora p { margin: 0; font-family: var(--mao); font-size: 1.42rem; line-height: 1.35; color: var(--tinta); }
-    .fora .preencher { margin-top: .8rem; }
 
     /* Avaliações do Google */
     .cabeca > p.nota-google { display: inline-flex !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: .2rem .55rem; padding: .45rem 1.05rem; background: var(--papel); border: 1.5px solid var(--tinta); border-radius: 999px; font-size: .98rem; color: var(--tinta) !important; }
@@ -666,8 +661,6 @@
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- MODELO: apagar esta faixa quando a Brendha aprovar -->
-  <div class="aviso-modelo">Modelo para aprovação. Os trechos em amarelo são para a Brendha confirmar.</div>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41Z"/></symbol>
@@ -675,6 +668,7 @@
     <symbol id="i-local" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
     <symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
     <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="m16 10.5 5.5-3v9l-5.5-3"/></g></symbol>
+    <symbol id="i-idioma" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></g></symbol>
     <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-6"/></g></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
@@ -732,11 +726,11 @@
         <figure class="topo-foto">
           <div class="foto-colada">
             <span class="fita" aria-hidden="true"></span>
-            <img src="fotos/brendha-wpp-512.webp"
-                 srcset="fotos/brendha-wpp-400.webp 400w, fotos/brendha-wpp-512.webp 512w"
+            <img src="fotos/brendha-topo-800.webp"
+                 srcset="fotos/brendha-topo-440.webp 440w, fotos/brendha-topo-800.webp 800w"
                  sizes="(min-width: 960px) 400px, 74vw"
-                 width="512" height="640"
-                 alt="Brendha Wachholz sorrindo, de óculos e camisa branca, com plantas ao fundo"
+                 width="800" height="1000"
+                 alt="Brendha Wachholz dando risada, de camisa branca estampada, diante de uma cortina clara"
                  fetchpriority="high">
           </div>
           <figcaption class="adesivo-psi">Mas pode me chamar de sua <strong>Psi</strong>!</figcaption>
@@ -756,6 +750,7 @@
           <ul class="fatos entra" style="--i:5">
             <li><svg aria-hidden="true"><use href="#i-video"/></svg>Online, de onde você estiver</li>
             <li><svg aria-hidden="true"><use href="#i-local"/></svg>Presencial em Coqueiros, Florianópolis</li>
+            <li><svg aria-hidden="true"><use href="#i-idioma"/></svg>Atendimento também em inglês</li>
           </ul>
         </div>
       </div>
@@ -817,7 +812,7 @@
         <ol class="lista-atuacao">
           <li data-revelar>
             <h3>Psicoterapia para adultos</h3>
-            <p>Sessões individuais, online ou presenciais em Coqueiros, com base na TCC e nas terapias contextuais. Seja para acolher emoções difíceis, seja para entender melhor o seu jeito de funcionar.</p>
+            <p>Sessões individuais, online ou presenciais em Coqueiros, com base na TCC e nas terapias contextuais. Seja para acolher emoções difíceis, seja para entender melhor o seu jeito de funcionar. Também atendo em inglês.</p>
           </li>
           <li data-revelar>
             <h3>Avaliação neuropsicológica</h3>
@@ -826,11 +821,11 @@
           </li>
           <li data-revelar>
             <h3>Palestras e treinamentos em saúde mental</h3>
-            <p>Psicologia de um jeito leve, acessível e baseado em evidências, para levar a conversa sobre saúde mental para mais gente. <span class="preencher">confirmar para quem (empresas, escolas...)</span></p>
+            <p>Para empresas, associações e eventos corporativos. Com a experiência em psicologia organizacional, falo principalmente sobre saúde mental e trabalho, de um jeito leve e baseado em evidências.</p>
           </li>
           <li data-revelar>
             <h3>Terapia assistida por animais</h3>
-            <p>Os animais também podem fazer parte do processo terapêutico. <span class="preencher">confirmar como funciona</span></p>
+            <p>Muito usada na reabilitação cognitiva, mas também facilita o trabalho no consultório. O cão ajuda no vínculo terapêutico, na psicoterapia, na avaliação ou na reabilitação neuropsicológica: reduz a ansiedade, ajuda a treinar a coordenação motora (oferecer um petisco já é um exercício!) e apoia a dessensibilização e a terapia de exposição para trabalhar medos e fobias.</p>
           </li>
         </ol>
       </div>
@@ -841,22 +836,23 @@
         <header class="cabeca centro" data-revelar>
           <p class="etiqueta">Sem rótulos, sem pressões</p>
           <h2 id="temas-titulo">Alguns temas que chegam até mim</h2>
-          <p>A terapia é para qualquer pessoa que queira se entender melhor. Estes são alguns dos assuntos mais comuns por aqui:</p>
+          <p>A terapia é para qualquer pessoa que queira se entender melhor. Os primeiros da lista são os que eu mais atendo:</p>
         </header>
         <ul class="mural" data-observar>
-          <li>Ansiedade</li>
-          <li>Ataques de pânico</li>
+          <li>Transtornos do humor</li>
+          <li>TDAH</li>
+          <li>Ansiedade (TAG)</li>
+          <li>Burnout</li>
+          <li>Transtornos de personalidade</li>
           <li>Depressão</li>
+          <li>Ataques de pânico</li>
           <li>Estresse</li>
-          <li>Angústia</li>
-          <li>Alterações de humor</li>
+          <li>Autismo</li>
           <li>Dificuldades nos relacionamentos</li>
-          <li>Bullying</li>
-          <li>TDAH e autismo</li>
           <li>Regulação emocional</li>
           <li>Autoconhecimento</li>
         </ul>
-        <p class="mural-nota">Não achou o seu motivo aqui? <a href="https://wa.me/5548988673221?text=Oi%2C%20Brendha!%20Vim%20pelo%20seu%20site%20e%20queria%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">Me chama</a> que a gente conversa. <span class="preencher">confirmar a lista de temas</span></p>
+        <p class="mural-nota">Não achou o seu motivo aqui? <a href="https://wa.me/5548988673221?text=Oi%2C%20Brendha!%20Vim%20pelo%20seu%20site%20e%20queria%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">Me chama</a> que a gente conversa.</p>
       </div>
     </section>
 
@@ -867,28 +863,33 @@
           <h2 id="avaliacao-titulo">Porque nem todo cérebro funciona da mesma forma.</h2>
           <p style="margin-top:1.3rem">A avaliação neuropsicológica investiga como funcionam a atenção, a memória, a linguagem, o raciocínio e as funções executivas, junto com aspectos emocionais e de comportamento. O resultado ajuda a entender dificuldades, esclarecer hipóteses diagnósticas e orientar os próximos passos do cuidado.</p>
           <p class="para-quem"><span>Para quem:</span> <span class="pilula">Crianças</span> <span class="pilula">Adolescentes</span> <span class="pilula">Adultos</span></p>
-          <h3>Quando pode ajudar <span class="preencher">confirmar</span></h3>
+          <h3>Quando pode ajudar</h3>
           <ul class="lista-check">
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Suspeita de TDAH ou de autismo (TEA), em qualquer idade</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Dificuldades de atenção, memória ou aprendizagem</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Mudanças no jeito de pensar, lembrar ou se organizar</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Quando a escola, a família ou outro profissional pede uma investigação</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Para entender como o seu cérebro funciona e adotar estratégias que dão certo no seu caso, com mais autoconhecimento e clareza</li>
           </ul>
         </div>
         <figure class="avaliacao-foto foto-colada" data-revelar>
           <span class="fita" aria-hidden="true"></span>
-          <img src="fotos/brendha-blazer-550.webp"
-               srcset="fotos/brendha-blazer-400.webp 400w, fotos/brendha-blazer-550.webp 550w"
+          <img src="fotos/brendha-avaliacao-640.webp"
+               srcset="fotos/brendha-avaliacao-400.webp 400w, fotos/brendha-avaliacao-640.webp 640w"
                sizes="(min-width: 960px) 300px, 80vw"
-               width="550" height="800" loading="lazy"
-               alt="Brendha de blazer caramelo e óculos, sorrindo e segurando um tablet">
+               width="640" height="931" loading="lazy"
+               alt="Brendha sorrindo, de blusa cor de caramelo, apoiada no encosto de uma cadeira">
         </figure>
         <div class="passos-cartao" data-revelar>
-          <h3>Como funciona <span class="preencher">confirmar as etapas</span></h3>
+          <h3>Como funciona</h3>
           <ol class="passos">
-            <li><strong>Entrevista inicial</strong><span>Uma conversa para entender a história, as queixas e o que se quer investigar.</span></li>
-            <li><strong>Sessões de testes</strong><span>Tarefas e testes padronizados, escolhidos de acordo com cada caso.</span></li>
-            <li><strong>Devolutiva</strong><span>Os resultados explicados com calma, com um documento por escrito e orientações.</span></li>
+            <li><strong>Entrevista inicial</strong><span>O primeiro contato: a queixa, os combinados e a explicação de como o processo funciona.</span></li>
+            <li><strong>Anamnese</strong><span>A queixa com mais detalhe, a história de vida e o histórico clínico.</span></li>
+            <li><strong>Entrevista diagnóstica</strong><span>Com base na anamnese, levanto as hipóteses e escolho os instrumentos para as testagens.</span></li>
+            <li><strong>Testes psicométricos</strong><span>Rastreio dos sintomas e da intensidade deles.</span></li>
+            <li><strong>Testes neuropsicológicos</strong><span>Medem o desempenho cognitivo, como atenção, memória e funções executivas.</span></li>
+            <li><strong>Análise dos dados</strong><span>Integração e interpretação de todos os resultados e construção do laudo.</span></li>
+            <li><strong>Devolutiva</strong><span>Os resultados explicados com calma, com o laudo e as orientações.</span></li>
           </ol>
           <a class="botao botao-laranja" href="https://wa.me/5548988673221?text=Oi%2C%20Brendha!%20Vim%20pelo%20seu%20site%20e%20queria%20saber%20mais%20sobre%20a%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener">
             <svg aria-hidden="true"><use href="#i-zap"/></svg>Tirar dúvidas sobre a avaliação
@@ -914,11 +915,11 @@
           </article>
           <article class="formato formato-presencial" data-revelar style="--atraso:.1s">
             <figure class="foto-local">
-              <img src="fotos/consultorio-640.webp"
-                   srcset="fotos/consultorio-400.webp 400w, fotos/consultorio-640.webp 640w"
+              <img src="fotos/consultorio-ninho-960.webp"
+                   srcset="fotos/consultorio-ninho-480.webp 480w, fotos/consultorio-ninho-960.webp 960w"
                    sizes="(min-width: 1100px) 400px, (min-width: 768px) 45vw, 90vw"
-                   width="640" height="800" loading="lazy"
-                   alt="Brendha no consultório, tirando uma foto no espelho">
+                   width="960" height="720" loading="lazy"
+                   alt="Brendha no sofá do consultório com o Ninho, um golden retriever">
             </figure>
             <h3><svg aria-hidden="true"><use href="#i-local"/></svg>Presencial em Coqueiros</h3>
             <address><strong>Edifício Coral Center</strong><br>Av. Almirante Tamandaré, 94, sala&nbsp;904<br>Coqueiros, Florianópolis/SC<br>CEP 88080-160</address>
@@ -932,14 +933,12 @@
             <table class="horarios">
               <caption class="sr">Horários de atendimento</caption>
               <tbody>
-                <tr data-dias="1,2"><th scope="row">Segunda e terça</th><td>8h às 18h</td></tr>
-                <tr data-dias="3"><th scope="row">Quarta</th><td>8h às 20h</td></tr>
-                <tr data-dias="4"><th scope="row">Quinta</th><td>8h às 19h</td></tr>
+                <tr data-dias="1,2,3,4"><th scope="row">Segunda a quinta</th><td>8h às 20h</td></tr>
                 <tr data-dias="5"><th scope="row">Sexta</th><td>8h às 12h</td></tr>
-                <tr data-dias="6,0"><th scope="row">Sábado e domingo</th><td>9h às 17h</td></tr>
+                <tr data-dias="6,0"><th scope="row">Sábado e domingo</th><td>Fechado</td></tr>
               </tbody>
             </table>
-            <p class="nota-pequena">Atendimento particular. <span class="preencher">confirmar sábado e domingo (está assim no Google)</span></p>
+            <p class="nota-pequena">Atendimento particular, em português ou em inglês.</p>
           </article>
         </div>
 
@@ -956,17 +955,17 @@
       <div class="caixa sobre">
         <figure class="sobre-foto foto-colada" data-revelar>
           <span class="fita" aria-hidden="true"></span>
-          <img src="fotos/brendha-690.webp"
-               srcset="fotos/brendha-420.webp 420w, fotos/brendha-690.webp 690w"
+          <img src="fotos/brendha-wpp-512.webp"
+               srcset="fotos/brendha-wpp-400.webp 400w, fotos/brendha-wpp-512.webp 512w"
                sizes="(min-width: 960px) 380px, 86vw"
-               width="690" height="840" loading="lazy"
-               alt="Brendha de óculos e blusa laranja, sorrindo">
+               width="512" height="640" loading="lazy"
+               alt="Brendha sorrindo, de óculos e camisa branca, com plantas ao fundo">
           <svg class="brilho b6" aria-hidden="true"><use href="#i-brilho"/></svg>
         </figure>
         <div class="sobre-texto" data-revelar>
           <p class="etiqueta">Prazer, Brendha</p>
           <h2 id="sobre-titulo">Para quem ainda não me conhece</h2>
-          <p style="margin-top:1.4rem">Sou psicóloga clínica, formada pela UNISUL em 2023 e pós-graduada em Psicologia do Esporte e do Exercício. Também estou na reta final da pós-graduação em Neuropsicologia <span class="preencher">confirmar se já concluiu</span>. A gente estuda um bocado para cuidar de vocês, viu?</p>
+          <p style="margin-top:1.4rem">Sou psicóloga clínica, formada pela UNISUL em 2023, pós-graduada em Psicologia do Esporte e do Exercício e em Neuropsicologia. A gente estuda um bocado para cuidar de vocês, viu?</p>
           <blockquote class="citacao">
             <p>Para mim, a psicologia vai além da técnica. Eu acredito muito que vínculo terapêutico importa: humor, leveza, acolhimento e uma relação genuína também fazem parte do meu processo.</p>
             <footer>Brendha Wachholz</footer>
@@ -979,7 +978,7 @@
                 <li>Graduação em Psicologia pela UNISUL (2023)</li>
                 <li>Pós-graduação em Psicologia do Esporte e do Exercício</li>
                 <li>Pós-graduação em Neuropsicologia pelo IPOG</li>
-                <li>Estudos no Instituto de Psicologia Baseada em Evidências (InPBE) <span class="preencher">confirmar o curso</span></li>
+                <li>Curso de Práticas Baseadas em Evidências no InPBE (Instituto de Psicologia Baseada em Evidências)</li>
                 <li>Psicóloga do Programa Check Up do Hospital Baía Sul</li>
                 <li>Estágios em psicologia clínica (Serviço de Psicologia da Unisul), jurídica (Ministério Público de SC) e organizacional (Clamed)</li>
                 <li>Psicologia educacional na EJA do Colégio Municipal Maria Luiza de Melo</li>
@@ -989,22 +988,20 @@
               <span class="fita" aria-hidden="true"></span>
               <h3>Fora do consultório</h3>
               <p>Casada, mãe de pet babona e fã número 1 de Crepúsculo (team Edward, óbvio). Amo viajar, conhecer lugares novos, livros de romance e suspense e correr ao ar livre.</p>
-              <span class="preencher">confirmar se quer este trecho</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- AVALIAÇÕES DO GOOGLE: a Brendha decide se quer manter (o CFP pede cuidado com depoimentos na divulgação).
-         Para tirar, apague do <section> até o </section> abaixo. Textos copiados da ficha do Google, só com o primeiro nome. -->
+    <!-- AVALIAÇÕES DO GOOGLE: a Brendha pediu para manter (07/12/2026). Textos da ficha do Google, só com o primeiro nome.
+         Para tirar, apague do <section> até o </section> abaixo. -->
     <section class="secao grao" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
       <div class="caixa">
         <header class="cabeca centro" data-revelar>
           <p class="etiqueta">Quem faz terapia comigo</p>
           <h2 id="avaliacoes-titulo">O que dizem no Google</h2>
           <p class="nota-google"><span class="estrelas" aria-hidden="true">★★★★★</span><span class="fim"><strong>5,0</strong> com 19 avaliações</span></p>
-          <p><span class="preencher">confirmar se quer as avaliações no site</span></p>
         </header>
         <ul class="depoimentos">
           <li data-revelar>
@@ -1054,6 +1051,10 @@
           <details class="duvida">
             <summary>Você atende por convênio?</summary>
             <div class="duvida-resposta"><p>Não. O atendimento é particular. Se tiver qualquer dúvida sobre valores, é só me chamar no WhatsApp.</p></div>
+          </details>
+          <details class="duvida">
+            <summary>Você atende em inglês?</summary>
+            <div class="duvida-resposta"><p>Sim! Também atendo em inglês, online ou presencial. É só me chamar no WhatsApp para combinar.</p></div>
           </details>
           <details class="duvida">
             <summary>A partir de que idade você atende?</summary>
